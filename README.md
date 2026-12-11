@@ -2,6 +2,8 @@
 
 A web application that allows users to search for artists and view details using the Deezer API.
 
+Visit: https://saruj111.github.io/Music-api-project/
+
 ## Features
 - Search for artists by name.
 - View artist details (image, name).
