@@ -1,65 +1,65 @@
 # Music Explorer
 
-A full-stack music exploration application featuring a frontend built with Vite and a backend powered by Express.
+A web application that allows users to search for artists and view details using the Deezer API.
 
 ## Features
-
-- [ ] Search for artists.
-- [ ] View artist details.
-- [ ] Responsive design.
+- Search for artists by name.
+- View artist details (image, name).
+- Proxied API calls to bypass CORS restrictions.
 
 ## Prerequisites
+- Node.js (v18 or higher recommended)
+- npm
 
-- [Node.js](https://nodejs.org/) (v18 or higher recommended)
-- [npm](https://www.npmjs.com/)
-
-## Installation
-
-1. Clone the repository:
-   ```bash
-   git clone <repository-url>
-   cd music-api-project
-   ```
-
-2. Install dependencies for all parts of the project:
-   ```bash
-   # Root
-   npm install
-   
-   # Frontend
-   cd music-explorer
-   npm install
-   
-   # Backend
-   cd ../music-explorer-backend
-   npm install
-   cd ..
-   ```
-
-## Usage
-
-To start both the frontend and backend simultaneously, run the following command from the root directory:
+## Setup & Installation
 
 ```bash
-npm start
-```
+1. Clone the repository
+git clone <repository-url>
 
-This will:
-- Start the backend server on `http://localhost:3000`.
-- Start the frontend development server on `http://localhost:5173`.
+cd spotify
 
-## Project Structure
+2. Install dependencies
+Install backend dependencies:
 
-- `/music-explorer`: Frontend application (Vite).
-- `/music-explorer-backend`: Backend API (Express).
-- `start.js`: Script to orchestrate running both services.
+cd spotify-music-explorer-backend
 
-## Known Issues
+npm install
 
-- The integration with the Spotify API is currently not functional and requires further implementation.
+cd ..
 
-## Built With
+Install frontend dependencies:
 
-- [Node.js](https://nodejs.org/)
-- [Express](https://expressjs.com/)
-- [Vite](https://vitejs.dev/)
+cd spotify-music-explorer
+
+npm install
+
+cd ..
+
+Running the Application
+
+This application consists of two parts that must be running simultaneously.
+
+1. Start the Backend Proxy Server
+
+Open a terminal and run:
+
+cd spotify-music-explorer-backend
+
+node server.js
+
+The proxy server will start on http://localhost:3000.
+
+2. Start the Frontend Development Server
+
+Open a second terminal and run:
+
+cd spotify-music-explorer
+
+npm run dev
+
+The frontend will start on http://localhost:5173.
+
+3. Access the App
+
+Open your browser and navigate to http://localhost:5173.
