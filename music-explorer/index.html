@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Spotify Music Explorer</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Spotify Music Explorer</h1>
+      <p class="subtitle">Search for an artist to see their details.</p>
+    </header>
+ 
+    <main>
+      <form id="search-form">
+        <input
+          id="search-input"
+          type="text"
+          placeholder="Search for an artist…"
+          autocomplete="off"
+        />
+        <button type="submit">Search</button>
+      </form>
+ 
+      <p id="status-message" role="status"></p>
+      <ul id="results-list"></ul>
+    </main>
+ 
+    <script type="module" src="/src/search.js"></script>
+  </body>
+</html>
